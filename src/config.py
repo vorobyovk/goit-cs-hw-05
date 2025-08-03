@@ -1,7 +1,7 @@
 from pathlib import Path
 
 # Налаштування аналізу слів
-DEFAULT_URL = "https://gutenberg.net.au/ebooks01/0100021.txt"
+DEFAULT_URL = "https://gutenberg.net.au/ebooks06/0602991.txt"
 MAX_WORDS_TO_DISPLAY = 10  # Максимальна кількість слів для відображення
 MINIMUM_WORD_LENGTH = 3  # Мінімальна довжина слова для аналізу
 
